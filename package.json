@@ -1,6 +1,7 @@
 {
 	"name": "how-i-roll",
 	"version": "0.1.0",
+	"license": "MIT",
 	"private": true,
 	"homepage": "https://projects.nebuloid.dev/how-i-roll",
 	"dependencies": {

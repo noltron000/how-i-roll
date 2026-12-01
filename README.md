@@ -1,3 +1,4 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 [![GitHub Pages deployment status](https://img.shields.io/github/actions/workflow/status/noltron000/how-i-roll/deploy.yml?branch=main&label=GitHub%20Pages)](https://github.com/noltron000/how-i-roll/actions/workflows/deploy.yml)
 
 # How I Roll
